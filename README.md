@@ -1,5 +1,5 @@
-<h2 align="center">Tahzeer Ashraf</h2>
-<h4 align="center">software dev based out of bengaluru/mumbai, IN</h4>
+<h1 align="center">Tahzeer Ashraf</h1>
+<h3 align="center">software dev based out of bengaluru/mumbai, IN</h3>
 
 <div align="center">
   <div align="center">
