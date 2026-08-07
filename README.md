@@ -6,6 +6,7 @@
     <a href="https://tahzeer.github.io" target="_blank">www</a> — 
     <a href="https://www.linkedin.com/in/tahzeer/" target="_blank">linkedin</a> — 
     <a href="https://github.com/tahzeer">github</a> —
+    <a href="https://gitlab.com/tahzeer">gitlab</a> —
     <a href="https://leetcode.com/u/tahzeer/" target="_blank">leetcode</a> —
     <a href="mailto:tahzeer.work@gmail.com" target="_blank">mail</a>
   <!-- </div>
