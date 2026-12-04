@@ -3,7 +3,7 @@
 
 <div align="center">
   <div align="center">
-    <a href="https://tahzeer.github.io" target="_blank">www</a> — 
+    <a href="https://tahzeer.dev" target="_blank">www</a> — 
     <a href="https://www.linkedin.com/in/tahzeer/" target="_blank">linkedin</a> — 
     <a href="https://github.com/tahzeer">github</a> —
     <a href="https://gitlab.com/tahzeer">gitlab</a> —
